@@ -1,0 +1,35 @@
+.container-movie-details {
+  height: 50%;
+}
+.movie-details-container {
+  display: flex;
+  justify-content: space-between;
+}
+.movie-poster-in-details {
+  width: 70%;
+  height: 500px;
+}
+.text-container {
+  margin: 20px;
+}
+.movie-name {
+  font-size: 30px;
+  font-family: 'Roboto';
+  font-weight: 500;
+  color: black;
+}
+p {
+  font-family: 'roboto';
+  color: grey;
+}
+.cast-details {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0px;
+}
+.cast-head{
+  font-weight: 500;
+  color: black;
+  margin: 5px;
+}
